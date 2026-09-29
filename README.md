@@ -43,7 +43,7 @@ The repository includes an interactive web interface located in `Dashboard/app.p
 ### Execution
 ```bash
 # Clone the repository
-git clone [https://github.com/zeki582/Anomaly-Detection.git](https://github.com/zeki582/Anomaly-Detection.git)
+git clone https://github.com/zekiaydinli/Anomaly-Detection.git
 cd Anomaly-Detection
 
 # Install dependencies
