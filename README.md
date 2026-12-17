@@ -127,15 +127,15 @@ An older console screenshot (`ModelPerformansMetrikleri.png`) shows Isolation Fo
 
 **STL** — six detections, precision / recall / F1 = 1.00. The smaller February spike is visible; the table marks all six injected days as detected.
 
-![STL dashboard](docs/screenshots/dashboard-stl-full.png)
+![STL dashboard](dashboard-stl-full.png)
 
 **Z-score** — five detections. 2025-02-22 is listed as missed (recall 0.83) with no false positives (precision 1.00).
 
-![Z-score dashboard](docs/screenshots/dashboard-zscore-full.png)
+![Z-score dashboard](dashboard-zscore-full.png)
 
 **Isolation Forest** — eight detections. Same Saturday miss, plus three false positives (precision 0.62, recall 0.83, F1 0.71).
 
-![Isolation Forest dashboard](docs/screenshots/dashboard-isolation-forest-full.png)
+![Isolation Forest dashboard](dashboard-isolation-forest-full.png)
 
 **Historical CLI captures** from development (kept at the repository root). Flag counts in `ComprehensiveAnomaliler.png` match the current processed file (STL 6, Z-score 5, Isolation Forest 8). `ModelPerformansMetrikleri.png` is an earlier Isolation Forest run and is not the reported benchmark.
 
